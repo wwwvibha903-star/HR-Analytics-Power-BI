@@ -57,19 +57,19 @@ This project demonstrates the use of Power BI to transform raw HR data into mean
 ## Dashboard Screenshots
 
 ### 1. Overview
-![Overview](Screenshots/Overview.png)
+![Overview](Overview.png)
 
 ### 2. Employees
-![Employees](Screenshots/Employees.png)
+![Employees](Employees.png)
 
 ### 3. Attrition
-![Attrition](Screenshots/Attrition.png)
+![Attrition](Attrition.png)
 
 ### 4. Departments
-![Departments](Screenshots/Departments.png)
+![Departments](Departments.png)
 
 ### 5. Education
-![Education](Screenshots/Education.png)
+![Education](Education.png)
 
 ### 6. Attrition Insights
-![Attrition Insights](Screenshots/Attrition%20Insights.png)
+![Attrition Insights](Attrition%20Insights.png)
