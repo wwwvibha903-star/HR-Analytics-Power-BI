@@ -33,6 +33,21 @@ The dashboard helps HR teams identify workforce trends and make data-driven deci
 - Active Employees: 40,769
 - Employees Left: 4,231
 - Attrition Rate: 9.40%
+## Key Findings
+- Employees scoring 1–2 on job satisfaction have 13–14% attrition, against 8–9% for scores 3–5.
+- Attrition is 11.2% at 0–4 years, against 7.5–8.1% at 5–14 years.
+- Customer Service has the highest department rate (10.4%).
+- Business travel shows little difference (about 9.5%).
+
+## Recommendations
+- Investigate the reasons behind low job satisfaction.
+- Strengthen onboarding and early-career support.
+- Review attrition in Customer Service.
+
+## Challenge Solved
+An inactive relationship caused active employees to appear as blank in the
+department chart. A DAX `Headcount` measure based on the employee snapshot
+table corrected the department totals and rates.
 
 ## Skills Demonstrated
 - Data Cleaning
